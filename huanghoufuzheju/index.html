@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>皇后扶着巨龙_奇幻史诗剧情解析_龙后传说世界观</title>
+<meta name="description" content="皇后扶着巨龙：奇幻史诗《龙后传说》剧情解析、角色关系、世界观设定与读者讨论，呈现王权与龙族之间的盟约故事。">
+<meta name="keywords" content="皇后扶着巨龙,龙后传说,奇幻史诗,龙族盟约,王权与巨龙">
+<meta name="author" content="龙后传说官方站">
+<meta property="og:title" content="皇后扶着巨龙_奇幻史诗剧情解析_龙后传说世界观">
+<meta property="og:description" content="皇后扶着巨龙：奇幻史诗《龙后传说》剧情解析与世界观设定。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b3a7d;
+  --brand-2:#6c5ce7;
+  --accent:#e0a03c;
+  --accent-2:#f4c26b;
+  --ink:#1e1f33;
+  --muted:#5b5f7a;
+  --line:#d8daea;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,40,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;flex:0 0 auto}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#2b2a5c 0%,#3b3a7d 55%,#5a4bb5 100%);
+  color:#fff;
+  padding:5.2rem 0 4.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(224,160,60,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.22em;color:var(--accent-2);border:1px solid rgba(244,194,107,.5);border-radius:999px;padding:.25rem .9rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e4e3f8;max-width:38em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-size:.98rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(224,160,60,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.86rem;max-width:70%;
+}
+.hero-badge strong{color:var(--brand)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--accent);margin-top:.6rem}
+.section-head p{color:var(--muted)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(38,40,90,.14);border-color:#c7c9e6}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+
+.figure-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.figure-card h3{font-size:1.06rem;color:var(--brand)}
+.figure-card p{font-size:.94rem;color:var(--muted);margin-bottom:.8rem}
+.tag{display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;background:#eef0fb;color:var(--brand);border:1px solid #dcdef5}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.36rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+.search-box input{border:0;outline:0;font-size:.92rem;padding:.3rem;width:12rem;background:transparent;color:var(--ink)}
+.search-box label{font-size:.85rem;color:var(--muted)}
+.empty-tip{display:none;color:var(--muted);padding:1.2rem 0;font-size:.95rem}
+.empty-tip.is-on{display:block}
+
+/* Chapter list */
+.chapter-list{display:grid;gap:1.1rem}
+.chapter{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.chapter:hover{transform:translateX(4px);border-color:var(--brand-2);box-shadow:var(--shadow)}
+.chapter .no{
+  width:64px;height:64px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:1.05rem;
+}
+.chapter h3{margin:0 0 .25rem;font-size:1.04rem}
+.chapter p{margin:0;color:var(--muted);font-size:.92rem}
+.chapter .meta{font-size:.82rem;color:var(--brand);white-space:nowrap}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--brand);display:block;line-height:1.2}
+.stat .lbl{font-size:.88rem;color:var(--muted)}
+
+/* Quote / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--muted);font-style:normal;
+}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s}
+.faq-item.is-open .faq-q::after{content:"−";transform:rotate(0)}
+.faq-q:hover{background:#f3f4fd}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:520px;padding-bottom:1.1rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* Interactions */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.9rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.38rem .9rem;font-size:.86rem;color:var(--muted);
+  cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.is-liked{background:#fdeef0;border-color:#f3b7c0;color:#c02a46}
+.act.is-saved{background:#eaf5ee;border-color:#a9d8ba;color:#1f7a48}
+.counter{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* Comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.9rem}
+.comment .who{display:flex;gap:.6rem;align-items:center;font-size:.9rem;color:var(--muted);margin-bottom:.35rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700}
+.comment .txt{font-size:.95rem;margin:0}
+.reveal-toggle{margin-top:.5rem;background:none;border:0;color:var(--brand);font-size:.88rem;cursor:pointer;padding:.2rem 0}
+.reveal-toggle:hover{text-decoration:underline}
+.more-comments{display:none}
+.more-comments.is-on{display:block}
+
+/* Footer */
+.site-footer{background:#1f1f3d;color:#cfd0e8;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem}
+.site-footer a:hover{color:var(--accent-2)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;color:#9a9cbb;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,21,45,.6);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.is-on{display:grid}
+.modal{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.modal h3{color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal label{display:block;font-size:.86rem;color:var(--muted);margin:.7rem 0 .25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfbff;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.btn-sm{padding:.5rem 1.1rem;font-size:.9rem}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:none;
+  box-shadow:0 10px 24px rgba(59,58,125,.4);z-index:60;
+}
+.back-top.is-on{display:grid;place-items:center}
+.back-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero{padding:3.6rem 0 3rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%}
+  .nav.is-open{display:block;padding-bottom:.6rem}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem .9rem;border-radius:12px}
+  .nav-wrap{flex-wrap:wrap}
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapter{grid-template-columns:64px 1fr;gap:.9rem}
+  .chapter .meta{grid-column:2}
+  .search-box input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"皇后扶着巨龙",
+  "url":"https://www.longhoulegend.example/",
+  "description":"奇幻史诗《龙后传说》官方站，围绕皇后扶着巨龙这一核心场景展开剧情解析、角色关系与世界观设定介绍。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"CreativeWork",
+    "name":"龙后传说",
+    "genre":"奇幻史诗",
+    "keywords":"皇后扶着巨龙,龙族盟约,王权与巨龙"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"龙后传说官方站"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="mark">龙</span>皇后扶着巨龙</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="is-active">剧情总览</a></li>
+        <li><a href="#characters">关键人物</a></li>
+        <li><a href="#chapters">章节脉络</a></li>
+        <li><a href="#world">世界观设定</a></li>
+        <li><a href="#discuss">读者讨论</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">奇幻史诗 · 龙后传说</span>
+        <h1>皇后扶着巨龙的那一夜，<em>王权与龙族的盟约</em>就此改写</h1>
+        <p class="lead">当王宫长廊尽头的龙息熄灭，皇后扶着巨龙缓缓起身，帝国的天平开始倾斜。《龙后传说》以一场近乎沉默的扶持开场，讲透了权力、忠诚与代价。这份剧情总览带你梳理每个关键节点，看清“皇后扶着巨龙”背后真正的分量。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">开始阅读</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80" alt="皇后扶着巨龙的史诗场景插画，宫殿长廊中垂首的巨龙与身披王袍的皇后">
+        <div class="hero-badge"><strong>核心场景</strong><br>皇后扶着巨龙，一句话撑起整部史诗的悬念。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <h2>剧情总览：一场扶持背后的三方博弈</h2>
+        <p>《龙后传说》没有用打斗完成开篇，而是让“皇后扶着巨龙”成为整卷的支点。它同时牵动三条线：王座的合法性、龙族的旧约、以及边境诸城的观望。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">王权线</span>
+          <h3>空悬的王座</h3>
+          <p>老国王病逝的第七日，王座仍空。议会以“龙怒未散”为由迟迟不肯加冕，皇后必须在礼法与恐惧之间做出选择。她伸手扶住巨龙的那一刻，等于向整个王国宣告：王权的正当性不由议会的投票决定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">旧约线</span>
+          <h3>百年前的龙族旧约</h3>
+          <p>旧约写明，龙族不干涉人族内政，人族必须为龙巢提供庇护。皇后扶着巨龙，是百年间第一次有人主动触碰龙族伤痕。旧约的条文没有变，但它的解释权，从此落进了皇后的手里。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边境线</span>
+          <h3>观望的诸城</h3>
+          <p>雾港、铁岭、青鸦三座边境城邦同时派出使者，他们要看的不是加冕礼，而是皇后能否「扶得动」巨龙。巨龙站起的那几秒，比任何诏书都更能说服他们留下来。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><span class="num">3</span><span class="lbl">条核心叙事线</span></div>
+        <div class="stat"><span class="num">12</span><span class="lbl">章正传篇幅</span></div>
+        <div class="stat"><span class="num">7</span><span class="lbl">位关键人物</span></div>
+        <div class="stat"><span class="num">118</span><span class="lbl">年龙族盟约</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters">
+    <div class="container">
+      <div class="section-head">
+        <h2>关键人物：谁在扶着巨龙，谁在看着</h2>
+        <p>故事里没有绝对的旁观者。每一个出场人物，都在用自己的方式回应“皇后扶着巨龙”这一场景：有人相信，有人质疑，也有人准备借势。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="charChips" role="tablist" aria-label="人物筛选">
+          <button class="chip is-on" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="crown" role="tab" aria-selected="false">王庭</button>
+          <button class="chip" data-filter="dragon" role="tab" aria-selected="false">龙族</button>
+          <button class="chip" data-filter="border" role="tab" aria-selected="false">边城</button>
+        </div>
+        <div class="search-box">
+          <label for="charSearch">搜索</label>
+          <input type="search" id="charSearch" placeholder="输入人物名或标签">
+        </div>
+      </div>
+
+      <div class="grid-3" id="charGrid">
+        <article class="card figure-card" data-cat="crown" data-keywords="皇后 伊瑟拉 王庭 扶持">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=80" alt="皇后伊瑟拉的肖像，深蓝王袍与银质冠饰">
+          <h3>皇后伊瑟拉</h3>
+          <p>亲手扶起巨龙的人。她并不相信驯服，只承认共生。面对议会时她言辞克制，面对巨龙时却几乎不说话——沉默是她留给王国的最后体面。</p>
+          <span class="tag">王庭</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="86">❤ 点赞 <span class="counter">86</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="dragon" data-keywords="巨龙 灰脊 龙族 鳞甲">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="巨龙灰脊在夜色中的轮廓，带着受损的翼膜">
+          <h3>巨龙灰脊</h3>
+          <p>旧约里最后一位守约者。翼膜有三道贯穿伤，龙息只剩半口。它接受皇后扶持不是为了报答，而是因为那是唯一没有向它索取誓言的触碰。</p>
+          <span class="tag">龙族</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="74">❤ 点赞 <span class="counter">74</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="crown" data-keywords="议长 奥德里克 王庭 议会">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="议长奥德里克在议事厅中发言的半身像">
+          <h3>议长奥德里克</h3>
+          <p>王权程序的捍卫者，也是“皇后扶着巨龙”最尖锐的批评者。他并不反对龙族，他反对的是让一个人的举动决定整座王城的走向。</p>
+          <span class="tag">王庭</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="41">❤ 点赞 <span class="counter">41</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="border" data-keywords="雾港 边境 使者 米拉">
+          <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=700&q=80" alt="雾港使者米拉站在海岸边的侧影">
+          <h3>雾港使者米拉</h3>
+          <p>三位边城使者中最年轻的一位。她在议事厅外等了整整一夜，只为确认一件事：皇后扶着巨龙之后，雾港的旧庇护条款还算不算数。</p>
+          <span class="tag">边城</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="53">❤ 点赞 <span class="counter">53</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="dragon" data-keywords="龙族 幼龙 索尔 巢群">
+          <img src="https://images.unsplash.com/photo-1534237710431-e2fc698436d0?auto=format&fit=crop&w=700&q=80" alt="幼龙索尔蜷在巢穴石壁旁的画面">
+          <h3>幼龙索尔</h3>
+          <p>巢群里唯一还会飞的一头。它不理解旧约，只记住皇后手掌覆在灰脊鳞片上的温度。后续章节里，它成了龙族与人族之间最不稳定的信使。</p>
+          <span class="tag">龙族</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="62">❤ 点赞 <span class="counter">62</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="border" data-keywords="铁岭 守备 哈兰 边城">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="铁岭守备哈兰身披旧甲的正面照">
+          <h3>铁岭守备哈兰</h3>
+          <p>铁岭是离龙巢最近的边城，也是损失最重的一座。哈兰对那头巨龙没有好感，但他承认：那一夜若皇后没有扶它起来，铁岭的城墙会比现在先塌。</p>
+          <span class="tag">边城</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="38">❤ 点赞 <span class="counter">38</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-cat="crown" data-keywords="御医 林恩 王庭 伤情">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="御医林恩在药房灯下的半身照">
+          <h3>御医林恩</h3>
+          <p>唯一有资格评估巨龙伤势的人。他的记述让“皇后扶着巨龙”有了物理依据：那副骨架已经撑不起自己，扶持不是修辞，是必须。</p>
+          <span class="tag">王庭</span>
+          <div class="interact">
+            <button class="act like-btn" data-base="29">❤ 点赞 <span class="counter">29</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="charEmpty">没有匹配的人物，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters">
+    <div class="container">
+      <div class="section-head">
+        <h2>章节脉络：从沉默的扶持到公开的盟约</h2>
+        <p>十二章正传围绕一个问题的反复追问展开：当巨龙不再可靠，谁来为盟约作保？“皇后扶着巨龙”是第一问，也是最后一问。</p>
+      </div>
+
+      <div class="chapter-list">
+        <article class="chapter">
+          <div class="no">01</div>
+          <div>
+            <h3>龙息熄灭的第七夜</h3>
+            <p>王座空悬，议会延缓加冕。皇后独自走进龙眠长廊，第一次看见那头不能自立的巨龙。</p>
+          </div>
+          <span class="meta">序 · 扶持</span>
+        </article>
+        <article class="chapter">
+          <div class="no">02</div>
+          <div>
+            <h3>鳞片上的那道旧伤</h3>
+            <p>御医林恩的伤情记述揭开了龙族百年旧约的裂口：守约者被消耗，而条文从未规定谁来修补。</p>
+          </div>
+          <span class="meta">起 · 旧约</span>
+        </article>
+        <article class="chapter">
+          <div class="no">03</div>
+          <div>
+            <h3>议事厅外的三位使者</h3>
+            <p>雾港、铁岭、青鸦的使者彻夜守候，他们等待的不是诏书，而是巨龙能否重新站起来的事实。</p>
+          </div>
+          <span class="meta">承 · 观望</span>
+        </article>
+        <article class="chapter">
+          <div class="no">04</div>
+          <div>
+            <h3>皇后扶着巨龙的公开时刻</h3>
+            <p>长廊的门被推开，众目睽睽之下，皇后伸手托住巨龙的颈侧。沉默比誓言更先抵达。</p>
+          </div>
+          <span class="meta">转 · 见证</span>
+        </article>
+        <article class="chapter">
+          <div class="no">05</div>
+          <div>
+            <h3>议长的第三种提案</h3>
+            <p>奥德里克既不承认加冕，也不否认盟约，他提出让王城与龙族各立一位担保人，把个人举动变成制度。</p>
+          </div>
+          <span class="meta">合 · 制度</span>
+        </article>
+        <article class="chapter">
+          <div class="no">06</div>
+          <div>
+            <h3>幼龙索尔的第一趟飞行</h3>
+            <p>龙族内部出现分歧：守约的灰脊垂首，年幼的索尔却想证明龙族仍然能飞、能还。</p>
+          </div>
+          <span class="meta">续 · 分歧</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLD -->
+  <section id="world">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" alt="龙巢山脉与王城之间的远景，薄雾笼罩着石质城墙">
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <h2>世界观设定：盟约不是驯服</h2>
+        </div>
+        <p>《龙后传说》的世界里，龙族与人类的百年旧约建立在“庇护换不干涉”之上。龙巢提供屏障，人族提供补给，双方都不越界。问题在于，旧约只写了义务，没写当一方衰弱时该怎么办。</p>
+        <p>灰脊受伤、后备的龙几乎绝迹之后，庇护能力正在消失，条款却没有随之终止。皇后扶着巨龙，本质上是在回答一个条文没写的问题：盟约的一方失去力量时，另一方是退约，还是补位。</p>
+        <p>王城的制度设计也围绕这一点展开。议会负责程序，皇庭负责决断，边城负责执行；当程序与现实错位，决断就必须先落地，哪怕它看上去像一次违规。</p>
+        <blockquote>“她扶的不是一头龙，是被条文遗忘的那一半约定。”——第四章开篇题记</blockquote>
+      </div>
+    </div>
+
+    <div class="container" style="margin-top:2.6rem">
+      <div class="grid-4">
+        <article class="card">
+          <span class="tag">地理</span>
+          <h3>龙巢山脉</h3>
+          <p>王城以北的第三列山脉，屏障作用正在随龙族衰弱而减弱，也是边城最担心的风险来源。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制度</span>
+          <h3>旧约条文</h3>
+          <p>共九条，核心是互不干涉与双向庇护，但缺少失效前的过渡条款，构成全书主要冲突。</p>
+        </article>
+        <article class="card">
+          <span class="tag">文化</span>
+          <h3>扶持礼</h3>
+          <p>龙族古礼中，向垂首的同伴伸出手臂代表承认其仍在群中。皇后扶着巨龙，无意中复现了这道古礼。</p>
+        </article>
+        <article class="card">
+          <span class="tag">冲突</span>
+          <h3>担保之争</h3>
+          <p>谁为盟约作保，谁就拥有解释权。王庭、龙族、边城三方为此展开贯穿全卷的角力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCUSS -->
+  <section id="discuss">
+    <div class="container">
+      <div class="section-head">
+        <h2>读者讨论：你怎么看那一扶</h2>
+        <p>关于“皇后扶着巨龙”，读者讨论集中在三点：这是勇气、是算计，还是别无选择。下面是部分精选评论。</p>
+      </div>
+
+      <div class="comment">
+        <div class="who"><span class="avatar">陵</span><span>青陵 · 读完第四章</span></div>
+        <p class="txt">我更愿意把它看成补位。条文没说清楚的地方，总要有人先用行动写上去。皇后没有喊口号，她只是伸手，这一点很打动人。</p>
+        <div class="interact">
+          <button class="act like-btn" data-base="128">❤ 点赞 <span class="counter">128</span></button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="who"><span class="avatar">港</span><span>雾港观察员 · 读完第六章</span></div>
+        <p class="txt">从边城视角看，那一扶比任何诏书都实在。我们等的是巨龙的腿有没有力，不是皇后的心有多善。</p>
+        <div class="interact">
+          <button class="act like-btn" data-base="96">❤ 点赞 <span class="counter">96</span></button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </div>
+
+      <button class="reveal-toggle" id="moreComments">展开更多 2 条讨论 ↓</button>
+
+      <div class="more-comments" id="moreCommentsBox">
+        <div class="comment" style="margin-top:.9rem">
+          <div class="who"><span class="avatar">议</span><span>程序派 · 读完第五章</span></div>
+          <p class="txt">我站奥德里克。个人勇气不能替代制度设计，否则皇后换人，盟约就会随之摇摆。</p>
+          <div class="interact">
+            <button class="act like-btn" data-base="54">❤ 点赞 <span class="counter">54</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">龙</span><span>巢群读者 · 全书重读</span></div>
+          <p class="txt">灰脊没有向她索取誓言，这是全书最干净的一笔。扶持本身就是双向的承认。</p>
+          <div class="interact">
+            <button class="act like-btn" data-base="77">❤ 点赞 <span class="counter">77</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于《龙后传说》与“皇后扶着巨龙”这一核心场景，读者最常问的几个问题。</p>
+      </div>
+
+      <div class="faq-item is-open">
+        <button class="faq-q" aria-expanded="true">“皇后扶着巨龙”到底出自哪一章？</button>
+        <div class="faq-a"><p>出现在第四章《皇后扶着巨龙的公开时刻》，但在第一章《龙息熄灭的第七夜》已有第一次私下扶持的伏笔，两处前后呼应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">巨龙为什么不自己站起来？</button>
+        <div class="faq-a"><p>按御医林恩的记述，灰脊的翼膜与后肢都有旧伤，龙息也只剩半口。它并非不愿起身，而是骨架已经撑不住自己的重量，这也是扶持成为必要动作的原因。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">旧约条文为什么会造成冲突？</button>
+        <div class="faq-a"><p>旧约共九条，规定了互不干涉与双向庇护，却没有写当一方衰弱时应当如何过渡。条文失效的空白地带，正是全卷冲突的起点。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">边城三城的选择有区别吗？</button>
+        <div class="faq-a"><p>雾港关心庇护条款是否延续，铁岭关心城墙与损失谁来承担，青鸦则保持观望。三城态度不同，但都以巨龙能否站起为判断依据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这本书适合什么样的读者？</button>
+        <div class="faq-a"><p>偏好政治博弈、盟约制度与克制情感表达的奇幻读者会更契合。它的冲突主要发生在议事厅与长廊里，而不是战场。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="card" style="background:linear-gradient(135deg,#2b2a5c,#4a45a0);color:#fff;border:0;padding:2.4rem">
+        <h2 style="font-size:clamp(1.3rem,2.4vw,1.8rem)">参与讨论，写下你理解的“扶持”</h2>
+        <p style="color:#dcdbf5;max-width:44em">每一位读者的解读都会成为《龙后传说》注疏的一部分。提交你的看法，或把本页分享给同行读者，一起拆解王权与龙族盟约的每一个细节。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openSubmit">提交你的解读</button>
+          <button class="btn btn-ghost" id="openReport">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>皇后扶着巨龙</h4>
+        <p style="font-size:.92rem;color:#a9abc9">《龙后传说》官方站，围绕“皇后扶着巨龙”这一核心场景，整理剧情解析、人物关系、章节脉络与世界观设定，并收集读者讨论。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#story">剧情总览</a></li>
+          <li><a href="#characters">关键人物</a></li>
+          <li><a href="#chapters">章节脉络</a></li>
+          <li><a href="#world">世界观设定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#discuss">读者讨论</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>皇后扶着巨龙</li>
+          <li>龙后传说</li>
+          <li>龙族盟约</li>
+          <li>王权与巨龙</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 龙后传说官方站 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">提交你的解读</h3>
+    <p>写下你对“皇后扶着巨龙”的理解，我们会整理进读者注疏。</p>
+    <label for="subName">署名</label>
+    <input id="subName" type="text" placeholder="例如：青陵">
+    <label for="subText">解读内容</label>
+    <textarea id="subText" rows="4" placeholder="说说你的看法……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" data-close style="color:var(--muted);border-color:var(--line)">取消</button>
+      <button class="btn btn-primary btn-sm" id="submitConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>发现内容与设定不符，或页面存在错误，欢迎告知。</p>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" rows="4" placeholder="请简要描述问题所在……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" data-close style="color:var(--muted);border-color:var(--line)">取消</button>
+      <button class="btn btn-primary btn-sm" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      document.querySelectorAll('nav a').forEach(function(a){a.classList.remove('is-active')});
+      if(e.target.classList.contains('is-active') === false) e.target.classList.add('is-active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-on'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同行读者'); }, function(){ showToast('复制失败，请长按地址栏手动复制'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(btn){
+      var counter = btn.querySelector('.counter');
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.dataset.base || counter.textContent, 10);
+      counter.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '❤ 已赞 ' : '❤ 点赞 ';
+      return;
+    }
+    var sbtn = e.target.closest('.save-btn');
+    if(sbtn){
+      var saved = sbtn.classList.toggle('is-saved');
+      sbtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 人物筛选 + 搜索 */
+  var chips = document.querySelectorAll('#charChips .chip');
+  var searchInput = document.getElementById('charSearch');
+  var cards = document.querySelectorAll('#charGrid .figure-card');
+  var emptyTip = document.getElementById('charEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('is-on', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-on');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  var moreBox = document.getElementById('moreCommentsBox');
+  moreBtn.addEventListener('click', function(){
+    var on = moreBox.classList.toggle('is-on');
+    moreBtn.textContent = on ? '收起讨论 ↑' : '展开更多 2 条讨论 ↓';
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('is-on');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(el){
+    el.classList.remove('is-on');
+    el.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask || e.target.hasAttribute('data-close')) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.querySelectorAll('.modal-mask.is-on').forEach(closeModal); }
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var text = document.getElementById('subText').value.trim();
+    if(!text){ showToast('请先填写你的解读内容'); return; }
+    closeModal(document.getElementById('submitModal'));
+    showToast((name ? name + '，' : '') + '解读已提交，感谢参与讨论');
+    document.getElementById('subText').value = '';
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){ showToast('请先描述你发现的问题'); return; }
+    closeModal(document.getElementById('reportModal'));
+    showToast('反馈已收到，我们会尽快核对');
+    document.getElementById('reportText').value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-on', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
